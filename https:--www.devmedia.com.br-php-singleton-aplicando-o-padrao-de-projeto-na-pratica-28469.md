@@ -1,0 +1,1 @@
+https://www.devmedia.com.br/php-singleton-aplicando-o-padrao-de-projeto-na-pratica/28469
